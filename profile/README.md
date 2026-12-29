@@ -9,5 +9,8 @@ MapleStudiosMC, a development team making mods for Minecraft: Java Edition. We a
 
 # Our team:
 Lead Developer: **LwkFurina**
+
 Tester / Developer: **Alya23930**
+
 Tester / Developer: **anonymous**
+
